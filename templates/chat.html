@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="theme-color" content="#202c33" />
+  <link rel="manifest" href="/static/manifest.json" />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <title>BottleChat — Anonymous Chat</title>
+</head>
+<body>
+  <div class="chat-viewport">
+    <div class="chat-shell" id="chatShell">
+      <header class="chat-header">
+        <div class="avatar-circle" id="partnerAvatar">?</div>
+        <div class="header-meta">
+          <div class="header-title" id="partnerName">Connecting...</div>
+          <div class="header-status" id="partnerStatus">Preparing anonymous bottle session</div>
+        </div>
+        <div class="header-actions">
+          <button class="icon-btn" id="clearBtn" type="button" title="Clear local messages">Clear</button>
+          <button class="icon-btn" id="nextBtn" type="button" title="Disconnect and find another bottle">Next</button>
+          <button class="icon-btn danger" id="reportBtn" type="button" title="Block &amp; Report">Report</button>
+        </div>
+      </header>
+
+      <div class="safety-strip">
+        <span>🔒 Zero identity • Text, Stickers &amp; GIFs • No photos/links</span>
+        <span class="role-chip" id="myAliasChip">Bottle</span>
+      </div>
+
+      <section class="messages-area" id="messagesArea" aria-live="polite">
+        <div class="system-pill">
+          Welcome! Your identity is hidden. You can start texting or send Stickers &amp; GIFs right away — they deliver as soon as the other bottle scans.
+        </div>
+      </section>
+
+      <div class="toast-banner" id="safetyToast" role="alert"></div>
+
+      <section class="media-drawer" id="mediaDrawer" hidden>
+        <div class="media-tabs">
+          <button class="media-tab active" id="tabEmojis" type="button">Emojis</button>
+          <button class="media-tab" id="tabStickers" type="button">Stickers (1,000)</button>
+          <button class="media-tab" id="tabGifs" type="button">GIFs (1,000)</button>
+          <button class="media-close" id="closeDrawerBtn" type="button" aria-label="Close picker">✕</button>
+        </div>
+        <div class="media-search-row" id="mediaFilterBar" hidden>
+          <input
+            id="mediaSearchInput"
+            type="search"
+            placeholder="Search expressions (love, laugh, sad, morning...)"
+          />
+          <div class="category-chips" id="categoryChips"></div>
+        </div>
+        <div class="media-scroll" id="mediaScroll">
+          <div class="media-grid" id="mediaGrid"></div>
+          <button class="load-more-btn" id="loadMoreBtn" type="button" hidden>Load more</button>
+        </div>
+      </section>
+
+      <form class="composer" id="composerForm" autocomplete="off">
+        <button
+          class="picker-btn"
+          id="pickerToggleBtn"
+          type="button"
+          disabled
+          title="Send built-in Stickers &amp; GIFs"
+          aria-label="Open Stickers and GIFs"
+        >😊</button>
+        <textarea
+          id="msgInput"
+          rows="1"
+          maxlength="1000"
+          placeholder="Connecting..."
+          disabled
+        ></textarea>
+        <button class="send-btn" id="sendBtn" type="submit" disabled aria-label="Send message">➤</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="/static/chat.js"></script>
+</body>
+</html>

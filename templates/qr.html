@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="theme-color" content="#202c33" />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <title>BottleChat — QR Code Print Studio</title>
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero-card">
+      <div class="brand-pill">🖨️ Printable Bottle QR Studio</div>
+      <h1 class="hero-title">Men &amp; Women Bottle QR Codes</h1>
+      <p class="hero-sub">
+        Use your computer's Wi-Fi IP address below when testing on two phones on the same Wi-Fi,
+        or enter your public HTTPS domain once deployed. Download the printable sticker cards
+        and stick them on the Men Bottle and Women Bottle.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-secondary" href="/">← Back Home</a>
+      </div>
+    </section>
+
+    <section class="studio-controls">
+      <div class="field">
+        <label for="baseUrlInput">Server Base URL (used inside QR codes)</label>
+        <input id="baseUrlInput" type="text" placeholder="http://192.168.1.10:8000" />
+      </div>
+      <div class="field">
+        <label for="pairCodeInput">Optional Pair Code (leave blank for random pairing)</label>
+        <input id="pairCodeInput" type="text" maxlength="24" placeholder="e.g. TABLE01" />
+      </div>
+      <button class="btn btn-primary" id="refreshQrBtn" type="button">Update QRs</button>
+    </section>
+
+    <section class="qr-grid">
+      <article class="qr-card">
+        <h2>Men Bottle QR</h2>
+        <p class="qr-sub">Stick on the Men bottle — pairs anonymously with Women bottle</p>
+        <div class="qr-preview-box">
+          <img id="menQrImg" alt="Men Bottle QR Code" />
+        </div>
+        <div class="qr-url" id="menQrUrl"></div>
+        <div class="btn-row" style="justify-content: center;">
+          <a class="btn btn-men" id="menDownloadQr" download="men_bottle_qr.png">Download QR</a>
+          <a class="btn btn-secondary" id="menDownloadCard" download="men_bottle_sticker.png">Download Sticker</a>
+          <a class="btn btn-secondary" id="menTestLink" target="_blank" rel="noopener">Open Chat</a>
+        </div>
+      </article>
+
+      <article class="qr-card">
+        <h2>Women Bottle QR</h2>
+        <p class="qr-sub">Stick on the Women bottle — pairs anonymously with Men bottle</p>
+        <div class="qr-preview-box">
+          <img id="womenQrImg" alt="Women Bottle QR Code" />
+        </div>
+        <div class="qr-url" id="womenQrUrl"></div>
+        <div class="btn-row" style="justify-content: center;">
+          <a class="btn btn-women" id="womenDownloadQr" download="women_bottle_qr.png">Download QR</a>
+          <a class="btn btn-secondary" id="womenDownloadCard" download="women_bottle_sticker.png">Download Sticker</a>
+          <a class="btn btn-secondary" id="womenTestLink" target="_blank" rel="noopener">Open Chat</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="/static/qr.js"></script>
+</body>
+</html>

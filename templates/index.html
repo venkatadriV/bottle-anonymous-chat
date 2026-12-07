@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="theme-color" content="#202c33" />
+  <link rel="manifest" href="/static/manifest.json" />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <title>BottleChat — Anonymous Men & Women Bottle Chat</title>
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero-card">
+      <div class="brand-pill">🔒 Zero Identity • Text Only • No Images</div>
+      <h1 class="hero-title">BottleChat — WhatsApp-Style Anonymous QR Chat</h1>
+      <p class="hero-sub">
+        Print two separate QR codes—one for the <strong>Men Bottle</strong> and one for the
+        <strong>Women Bottle</strong>. Anyone who scans a bottle immediately opens this
+        WhatsApp-like chat app and connects anonymously with the opposite bottle.
+        No names, no phone numbers, no images, and no links are ever allowed.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="/qr">Open QR Code Print Studio</a>
+        <a class="btn btn-men" href="/scan/men">Test Men Bottle Scan</a>
+        <a class="btn btn-women" href="/scan/women">Test Women Bottle Scan</a>
+      </div>
+    </section>
+
+    <section class="feature-grid">
+      <article class="feature-card">
+        <h3>1. Zero Identity</h3>
+        <p>
+          No login, no phone number, no profile photo, and no chat database.
+          Sessions live only in memory and wipe instantly when closed.
+        </p>
+      </article>
+      <article class="feature-card">
+        <h3>2. Strictly Text-Only</h3>
+        <p>
+          Camera, gallery, file drops, image paste, HTML tags, and external URLs
+          are blocked on both the client and WebSocket server.
+        </p>
+      </article>
+      <article class="feature-card">
+        <h3>3. Instant Bottle Pairing</h3>
+        <p>
+          Men Bottle scans automatically pair 1-on-1 with Women Bottle scans—or
+          use optional Pair Codes so two physical bottles share one private room.
+        </p>
+      </article>
+      <article class="feature-card">
+        <h3>4. Built-in Safety Controls</h3>
+        <p>
+          Includes Next Match, Clear Screen, Rate Limiting, and one-tap
+          Report &amp; Block that permanently separates sessions.
+        </p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
